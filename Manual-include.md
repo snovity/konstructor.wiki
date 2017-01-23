@@ -11,7 +11,7 @@ class SomeClass
 end
 ```
 Gem authors should always manually include Konstructor, i.e. do
-inside gems:
+inside gem:
 ```ruby
 require 'konstructor/no_core_ext' 
 ```
