@@ -33,7 +33,7 @@ module SomeModule
 end        
 ```
 
-## Declaring inherited method as konstructor
+## Declaring inherited methods
 
 Methods inherited from superclasses can't become konstructors in 
 subclasses. To achieve the effect, define a new method, 
