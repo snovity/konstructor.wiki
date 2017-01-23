@@ -14,25 +14,6 @@ or
   end
 ```
 
-## Declaring in modules
-
-Modules can't have konstructors. Use `ActiveSupport::Concern` and 
-declare konstructor in `included` block.
-
-```ruby
-module SomeModule
-  extend ActiveSupport::Concern
-    
-  included do      
-    konstructor :create
-  end
-  
-  # konstructor <- would raise Konstructor::IncludeInModuleError
-  def create
-  end
-end        
-```
-
 ## Declaring inherited methods
 
 Methods inherited from superclasses can't become konstructors in 
@@ -59,4 +40,23 @@ end
 
 obj = SomeSubclass.complex_create(2, 3)
 obj.val # 5
+```
+
+## Declaring in modules
+
+Modules can't have konstructors. Use `ActiveSupport::Concern` and 
+declare konstructor in `included` block.
+
+```ruby
+module SomeModule
+  extend ActiveSupport::Concern
+    
+  included do      
+    konstructor :create
+  end
+  
+  # konstructor <- would raise Konstructor::IncludingInModuleError
+  def create
+  end
+end        
 ```
