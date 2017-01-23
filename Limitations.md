@@ -27,7 +27,7 @@ module SomeModule
     konstructor :create
   end
   
-  # konstructor declaration here would raise Konstructor::IncludeInModuleError
+  # konstructor <- would raise Konstructor::IncludeInModuleError
   def create
   end
 end        
@@ -49,7 +49,7 @@ class SomeClass
 end
 
 class SomeSubclass < SomeClass
-  konstructor :create # will not work
+  # konstructor :create <- would raise Konstructor::DeclaringInheritedError
 
   konstructor
   def complex_create(val1, val2)
@@ -59,5 +59,4 @@ end
 
 obj = SomeSubclass.complex_create(2, 3)
 obj.val # 5
-``` 
-
+```
