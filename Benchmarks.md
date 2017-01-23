@@ -1,4 +1,4 @@
-This compares defining 5 empty methods on a class with simple `def`, `attr_accessor` and declaring and defining 5 constructors.
+This compares defining 5 empty methods via `def`, adding 5 properties via `attr_accessor` and declaring 5 constructors.
 
 ```
                                      user     system      total        real
