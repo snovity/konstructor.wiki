@@ -1,2 +1,2 @@
-[Manual include](Manual_include)
-[Reflection methods](Reflection_methods)
+* [Manual include](Manual_include)
+* [Reflection methods](Reflection_methods)
