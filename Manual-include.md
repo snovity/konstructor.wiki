@@ -1,5 +1,5 @@
-If you wish to manually `include Konstructor` in class only when you
-use `konstructor` keyword, do
+Although including Konstructor globally doesn't create conflicts or introduce performance issues, sometimes it makes sense to include it manually only when you need it.
+
 ```ruby
 gem 'konstructor', require: 'konstructor/no_core_ext'
 ```
