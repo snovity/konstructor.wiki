@@ -26,7 +26,8 @@ module SomeModule
   included do      
     konstructor :create
   end
-    
+  
+  # konstructor declaration here would raise Konstructor::IncludeInModuleError
   def create
   end
 end        
