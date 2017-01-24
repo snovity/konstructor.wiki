@@ -47,7 +47,7 @@ obj.val # 5
 ## Declaring in modules
 
 Modules can't have konstructors. Use `ActiveSupport::Concern` and 
-declare konstructor in `included` block.
+use `konstructor` in `included` block.
 
 ```ruby
 module SomeModule
