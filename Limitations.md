@@ -18,7 +18,7 @@ or
 
 ## Declaring inherited methods
 
-Methods inherited from superclasses can't become konstructors in 
+Methods inherited from superclasses can't be declared with `konstructor` in 
 subclasses. To achieve the effect, define a new method, 
 mark it as konstructor and call the inherited one. 
 
