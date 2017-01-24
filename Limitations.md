@@ -1,3 +1,5 @@
+When limitation is hit, `konstructor` raises an exception subclassing `Konstructor::Error`.
+
 ## Reserved names
 
 Using reserved method names `new` and `initialize` for additional 
