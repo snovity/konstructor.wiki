@@ -1,4 +1,4 @@
-Although having `konstructor` keyword in all classes doesn't create conflicts or introduce performance issues, sometimes it makes sense to include it manually:
+Although having `konstructor` keyword in all classes doesn't create conflicts or introduce performance issues, sometimes it makes sense to include it manually. First, add following require option in Gemfile
 
 ```ruby
 gem 'konstructor', require: 'konstructor/no_core_ext'
