@@ -1,4 +1,4 @@
-* [Manual include](Manual_include)
+* [Manual include](Manual-include)
 * [Limitations](Limitations)
 * [Benchmarks](Benchmarks)
-* [Reflection methods](Reflection_methods)
+* [Reflection methods](Reflection-methods)
