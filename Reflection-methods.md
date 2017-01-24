@@ -7,8 +7,8 @@ Konstructor.is?(SomeClass, :recreate) # true
 Konstructor.is?(SomeClass, :something_else) # false
 ``` 
  
-It will return true even if no such constructor has 
-been defined yet. Like:
+It will return true even if constructor has been declared, 
+but not been defined yet. Like:
 ```ruby
 class SomeClass
   konstructor :create
