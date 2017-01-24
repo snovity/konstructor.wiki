@@ -12,7 +12,7 @@ class SomeClass
   end
 end
 ```
-Gem authors should always manually include Konstructor with
+Gem authors should always manually include Konstructor by doing the following require
 ```ruby
 require 'konstructor/no_core_ext' 
 ```
