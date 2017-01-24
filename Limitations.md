@@ -19,8 +19,8 @@ or
 ## Declaring inherited methods
 
 Methods inherited from superclasses can't be declared with `konstructor` in 
-subclasses. To achieve the effect, define a new method, 
-mark it as konstructor and call the inherited one. 
+subclasses. To achieve the effect, define a new method, use `konstructor` on it, 
+and call the inherited one. 
 
 ```ruby
 class SomeClass
@@ -46,7 +46,7 @@ obj.val # 5
 
 ## Declaring in modules
 
-Modules can't have konstructors. Use `ActiveSupport::Concern` and 
+Modules can't have `konstructor` declarations. Use `ActiveSupport::Concern` and 
 use `konstructor` in `included` block.
 
 ```ruby
