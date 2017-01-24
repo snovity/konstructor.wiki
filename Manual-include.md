@@ -1,4 +1,4 @@
-Although including Konstructor globally doesn't create conflicts or introduce performance issues, sometimes it makes sense to include it manually only when you need it.
+Although having `konstructor` keyword in classes doesn't create conflicts or introduce performance issues, sometimes it makes sense to include it manually only when you need it:
 
 ```ruby
 gem 'konstructor', require: 'konstructor/no_core_ext'
