@@ -12,4 +12,4 @@ konstructor before:              0.340000   0.000000   0.340000 (  0.337604)
 konstructor nameless:            0.340000   0.000000   0.340000 (  0.342662)
 ```
 
-See task `:benchmark` in [Rakefile](https://github.com/snovity/konstructor/blob/master/Rakefile) for full benchmark source. Ruby version used to generated the output is `ruby 2.3.0p0 (2015-12-25 revision 53290) [x86_64-linux]`
+The output was generated with `ruby 2.3.0p0`. See task `:benchmark` in [Rakefile](https://github.com/snovity/konstructor/blob/master/Rakefile) for full benchmark source.
