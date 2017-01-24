@@ -2,8 +2,7 @@ When limitation is hit, `konstructor` raises an exception subclassing `Konstruct
 
 ## Reserved names
 
-Using reserved method names `new` and `initialize` for additional 
-constructor declaration will raise an error:
+Using reserved method names `new` and `initialize` in `konstructor` declaration will raise an error:
 ```ruby
   konstructor
   def initialize # raises Konstructor::ReservedNameError
