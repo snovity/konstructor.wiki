@@ -46,7 +46,7 @@ obj.val # 5
 ## Declaring in modules
 
 Modules can't have `konstructor` declarations. Use `ActiveSupport::Concern` and 
-use `konstructor` in `included` block.
+put `konstructor` in `included` block.
 
 ```ruby
 module SomeModule
