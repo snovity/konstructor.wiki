@@ -3,15 +3,15 @@ This compares:
 * adding 5 properties via `attr_accessor` 
 * declaring 5 empty constructors in various ways
 
-For MRI Ruby 2.3.0
+For MRI Ruby 2.3.1
 
 ```
                                      user     system      total        real
-def:                             0.030000   0.000000   0.030000 (  0.033579)
-attr_accessor:                   0.140000   0.000000   0.140000 (  0.136923)
-konstructor after:               0.250000   0.000000   0.250000 (  0.259031)
-konstructor before:              0.340000   0.000000   0.340000 (  0.337604)
-konstructor nameless:            0.340000   0.000000   0.340000 (  0.342662)
+def:                             0.030000   0.000000   0.030000 (  0.035145)
+attr_accessor:                   0.130000   0.010000   0.140000 (  0.126035)
+konstructor after:               0.260000   0.000000   0.260000 (  0.261737)
+konstructor before:              0.330000   0.000000   0.330000 (  0.332395)
+konstructor nameless:            0.340000   0.000000   0.340000 (  0.343861)
 ```
 
 For MRI Ruby 1.9.3
