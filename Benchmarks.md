@@ -3,7 +3,7 @@ This compares:
 * adding 5 properties via `attr_accessor` 
 * declaring 5 empty constructors in various ways
 
-For MRI Ruby 2.3.1
+MRI Ruby 2.3.1
 
 ```
                                      user     system      total        real
@@ -14,7 +14,7 @@ konstructor before:              0.330000   0.000000   0.330000 (  0.332395)
 konstructor nameless:            0.340000   0.000000   0.340000 (  0.343861)
 ```
 
-For MRI Ruby 1.9.3
+MRI Ruby 1.9.3
 ```
                                      user     system      total        real
 def:                             0.060000   0.000000   0.060000 (  0.060832)
@@ -24,7 +24,7 @@ konstructor before:              0.500000   0.000000   0.500000 (  0.503892)
 konstructor nameless:            0.490000   0.000000   0.490000 (  0.481627)
 ```
 
-For JRuby 2.2.3
+JRuby 2.2.3
 ```
                                      user     system      total        real
 def:                             0.520000   0.000000   0.520000 (  0.125628)
