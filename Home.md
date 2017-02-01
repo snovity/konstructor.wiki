@@ -1,4 +1,5 @@
 * [Manual include](Manual-include)
 * [Limitations](Limitations)
 * [Benchmarks](Benchmarks)
+* [Thread safety](Thread-safety)
 * [Reflection methods](Reflection-methods)
