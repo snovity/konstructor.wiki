@@ -1,10 +1,9 @@
 You can check if certain instance method name has been declared as 
-constructor or is a default constructor by running.
+constructor by running.
 ```ruby
-Konstructor.is?(SomeClass, :initialize) # true
-Konstructor.is?(SomeClass, :create) # true
-Konstructor.is?(SomeClass, :recreate) # true
-Konstructor.is?(SomeClass, :something_else) # false
+Konstructor.declared?(SomeClass, :create) # true
+Konstructor.declared?(SomeClass, :recreate) # true
+Konstructor.declared?(SomeClass, :something_else) # false
 ``` 
  
 It will return true even if constructor has been declared, 
