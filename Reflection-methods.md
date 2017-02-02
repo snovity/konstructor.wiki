@@ -1,4 +1,4 @@
-You can check if certain instance method name has been declared as 
+You can check if certain method name has been declared as 
 a constructor by running.
 ```ruby
 Konstructor.declared?(SomeClass, :create) # true
