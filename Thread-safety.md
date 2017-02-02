@@ -10,9 +10,9 @@ class SomeClass
   Thread.new { konstructor :build }
 end
 ```
-`konstructor` keyword uses `MonitorMixin` from Ruby core library to synchronize declaration calls, it works for both CRuby and JRuby.
+`konstructor` keyword uses `MonitorMixin` from Ruby core library to synchronize declaration calls.
 
-When `konstructor` keyword is used without method names, its effect is local to the current fiber or thread. The following code will declare one constructor `create` even though method `not_a_constructor` is defined inside another thread before method `create`.
+When `konstructor` keyword is used without method names, its effect is local to the current fiber or thread. The following code will declare one constructor `create` even though method `not_a_constructor` is defined in another thread before method `create`.
 ```ruby
 class SomeClass
   konstructor
@@ -22,3 +22,4 @@ class SomeClass
   end
 end
 ```
+`konstructor` uses fiber-local variables to implement this.
