@@ -3,7 +3,7 @@ This compares:
 * adding 5 properties via `attr_accessor` 
 * declaring 5 empty constructors in various ways
 
-MRI Ruby 2.3.1
+CRuby 2.3.1
 
 ```
                                      user     system      total        real
@@ -14,7 +14,7 @@ konstructor before:              0.330000   0.000000   0.330000 (  0.332395)
 konstructor nameless:            0.340000   0.000000   0.340000 (  0.343861)
 ```
 
-MRI Ruby 1.9.3
+CRuby 1.9.3
 ```
                                      user     system      total        real
 def:                             0.060000   0.000000   0.060000 (  0.060832)
@@ -27,11 +27,11 @@ konstructor nameless:            0.490000   0.000000   0.490000 (  0.481627)
 JRuby 2.2.3
 ```
                                      user     system      total        real
-def:                             0.520000   0.000000   0.520000 (  0.125628)
-attr_accessor:                   0.840000   0.040000   0.880000 (  0.214842)
-konstructor after:               2.240000   0.060000   2.300000 (  0.679289)
-konstructor before:              0.730000   0.000000   0.730000 (  0.443381)
-konstructor nameless:            0.780000   0.010000   0.790000 (  0.432723)
+def:                             0.620000   0.000000   0.620000 (  0.152604)
+attr_accessor:                   0.870000   0.000000   0.870000 (  0.206049)
+konstructor after:               3.200000   0.040000   3.240000 (  0.807456)
+konstructor before:              1.140000   0.060000   1.200000 (  0.652955)
+konstructor nameless:            0.970000   0.010000   0.980000 (  0.713978)
 ```
 
 See task `:benchmark` in [Rakefile](https://github.com/snovity/konstructor/blob/master/Rakefile) for full benchmark source.
