@@ -1,4 +1,4 @@
-The following declarations will declare 3 constructors `create`, `recreate` and `build` no matter how the threads are executed in both CRuby or JRuby.
+The following code will declare 3 constructors `create`, `recreate` and `build` no matter how the threads are executed in both CRuby or JRuby.
 ```ruby
   class SomeClass
     konstructor :create
