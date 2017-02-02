@@ -13,4 +13,4 @@ class SomeClass
   konstructor :create
 end
 ```
-Konstructor body may be supplied in subclasses.
+In this case constructor body may be supplied in class reopenings or subclasses.
