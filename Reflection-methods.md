@@ -1,5 +1,5 @@
 You can check if certain instance method name has been declared as 
-constructor by running.
+a constructor by running.
 ```ruby
 Konstructor.declared?(SomeClass, :create) # true
 Konstructor.declared?(SomeClass, :recreate) # true
