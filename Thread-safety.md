@@ -1,4 +1,4 @@
-`konstructor` keyword uses Ruby STD library `MonitorMixin` to synchronize declaration calls. The following will create three constructors `create`, `recreate` and `build` no matter how thread execution is scheduled. 
+`konstructor` keyword uses `MonitorMixin` from Ruby core library to synchronize declaration calls. The following will create 3 constructors `create`, `recreate` and `build` no matter how thread concurrency is handled (in CRuby or JRuby).
 ```ruby
   class SomeClass
     konstructor :create
